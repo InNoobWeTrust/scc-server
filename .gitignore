@@ -44,3 +44,8 @@ Thumbs.db
 # Build output
 /bin/
 /dist/
+server
+
+# Exported stats
+stats.json
+stats.csv
